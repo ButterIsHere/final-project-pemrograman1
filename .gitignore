@@ -1,0 +1,7 @@
+db.properties
+.env
+.idea/
+*.iml
+nbproject/private/
+out/
+sources.txt

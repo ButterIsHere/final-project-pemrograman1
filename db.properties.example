@@ -1,0 +1,5 @@
+# Salin menjadi db.properties (jangan di-commit) lalu sesuaikan.
+# Laragon biasanya: user=root, password kosong.  Docker (compose di repo): user=root, password=root.
+db.url=jdbc:mysql://localhost:3306/perpustakaan?sslMode=DISABLED&allowPublicKeyRetrieval=true
+db.user=root
+db.password=
